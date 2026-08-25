@@ -1,0 +1,33 @@
+{
+  "name": "glass-index",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Glass Property Index — searchable multi-parameter index of optical and technical glasses",
+  "scripts": {
+    "data": "tsx scripts/export.ts",
+    "dev": "npm run data && vite",
+    "build": "npm run data && vite build && node scripts/check-origins.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "npm run build && node scripts/serve.mjs dist",
+    "serve": "node scripts/serve.mjs dist",
+    "check:origins": "node scripts/check-origins.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "playwright": "^1.62.1",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2",
+    "vitest": "^2.0.5"
+  }
+}

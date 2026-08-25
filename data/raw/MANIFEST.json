@@ -1,0 +1,37 @@
+﻿[
+    {
+        "file":  "schott.agf",
+        "url":  "https://raw.githubusercontent.com/nzhagen/zemaxglass/master/src/ZemaxGlass/AGF_files/schott.agf",
+        "retrievedDate":  "2026-08-21",
+        "bytes":  228484,
+        "sha256":  "a5d5b02ca1a49ac1dab8ce22f722d303f29963a8a2b05c467950ed27f94859e8"
+    },
+    {
+        "file":  "ohara.agf",
+        "url":  "https://raw.githubusercontent.com/nzhagen/zemaxglass/master/src/ZemaxGlass/AGF_files/ohara.agf",
+        "retrievedDate":  "2026-08-21",
+        "bytes":  715345,
+        "sha256":  "6443303c43900b13f9af1fc0734776ab1dc22dc2aa7b502d382af550bd281a74"
+    },
+    {
+        "file":  "hoya.agf",
+        "url":  "https://raw.githubusercontent.com/nzhagen/zemaxglass/master/src/ZemaxGlass/AGF_files/hoya.agf",
+        "retrievedDate":  "2026-08-21",
+        "bytes":  1214720,
+        "sha256":  "67f4f16b99eff00e0854cb272657116aebd19d61e82608089d05aa1b1cb505c0"
+    },
+    {
+        "file":  "cdgm.agf",
+        "url":  "https://raw.githubusercontent.com/nzhagen/zemaxglass/master/src/ZemaxGlass/AGF_files/cdgm.agf",
+        "retrievedDate":  "2026-08-21",
+        "bytes":  271332,
+        "sha256":  "8274fe17c7707f61b27bc4d59a902749b8fd298643aecc667ff76e49bd1e0368"
+    },
+    {
+        "file":  "corning.agf",
+        "url":  "https://raw.githubusercontent.com/nzhagen/zemaxglass/master/src/ZemaxGlass/AGF_files/corning.agf",
+        "retrievedDate":  "2026-08-21",
+        "bytes":  147207,
+        "sha256":  "b4e5b4a22adc8222f5573d60e6076e7fd84678ad33d4ec6b70703513e737a21a"
+    }
+]
