@@ -61,6 +61,8 @@ export type PropertyKey =
   | 'cte'
   | 'transformation_temp'
   | 'softening_point'
+  | 'annealing_point'
+  | 'strain_point'
   | 'thermal_conductivity'
   | 'specific_heat'
   | 'stress_optical_coefficient'

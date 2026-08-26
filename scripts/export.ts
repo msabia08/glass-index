@@ -21,6 +21,7 @@ import { manufacturers, sources, glassId } from '../data/index';
 import type { SeedGlass, SeedMeasurement, SeedSource } from '../data/types';
 import { validateSeed } from './validate';
 import { buildGlassList } from './ingest-agf';
+import { buildMatwebGlasses } from './ingest-matweb';
 import {
   computeReferenceLines,
   type DispersionFormula,
@@ -61,7 +62,9 @@ const GRID: GridMeta = {
 /** Max tier admitted into the filter projection (§4.4: tier 5 excluded). */
 const FILTER_TIER_MAX = 4;
 
-const sourceByRef = new Map<string, SeedSource>(sources.map((s) => [s.ref, s]));
+/** All source documents; ingestion steps append to this before export runs. */
+const allSources: SeedSource[] = [...sources];
+const sourceByRef = new Map<string, SeedSource>(allSources.map((s) => [s.ref, s]));
 
 function sourceOut(ref: string): SourceOut {
   const s = sourceByRef.get(ref);
@@ -129,6 +132,7 @@ function canonicalize(g: SeedGlass): CanonicalGlass {
     ['poisson_ratio', 'poisson_ratio'],
     ['transformation_temp_c', 'transformation_temp'],
     ['abbe_d', 'abbe_d'],
+    ['abbe_e', 'abbe_e'],
   ];
   for (const [col, key] of simple) {
     const m = pick(byKey(key));
@@ -167,11 +171,16 @@ function canonicalize(g: SeedGlass): CanonicalGlass {
   const cteB = pick(cteAll.filter((m) => cteInRange(m, 20, 300)));
   if (cteB?.value !== undefined) scalars.cte_20_300 = cteB.value;
 
-  // n_d: tabulated value at the d line wins; otherwise computed (tier 3)
+  // n_d / n_e: tabulated values at (or within 0.05 nm of) the d / e lines
+  // win; otherwise computed from the dispersion formula (tier 3). The 0.05 nm
+  // tolerance admits catalog rounding like "587.6 nm" (Δn < 1e-5) but never a
+  // different spectral line.
+  const riAll = byKey('refractive_index');
   const ndTab = pick(
-    byKey('refractive_index').filter(
-      (m) => Math.abs(Number(m.conditions?.wavelength_nm) - 587.5618) < 0.01,
-    ),
+    riAll.filter((m) => Math.abs(Number(m.conditions?.wavelength_nm) - 587.5618) < 0.05),
+  );
+  const neTab = pick(
+    riAll.filter((m) => Math.abs(Number(m.conditions?.wavelength_nm) - 546.074) < 0.05),
   );
   const formula: DispersionFormula | null =
     g.dispersion && g.dispersion.tier <= FILTER_TIER_MAX
@@ -195,7 +204,8 @@ function canonicalize(g: SeedGlass): CanonicalGlass {
       note: 'Computed from the dispersion formula at 587.5618 nm.',
     });
   }
-  if (lines?.n_e != null) {
+  if (neTab?.value !== undefined) scalars.n_e = neTab.value;
+  else if (lines?.n_e != null) {
     scalars.n_e = lines.n_e;
     derived.push({
       key: 'n_e',
@@ -215,7 +225,7 @@ function canonicalize(g: SeedGlass): CanonicalGlass {
       note: 'Computed as (n_d − 1)/(n_F − n_C) from the dispersion formula.',
     });
   }
-  if (lines?.abbe_e != null) {
+  if (scalars.abbe_e === undefined && lines?.abbe_e != null) {
     scalars.abbe_e = lines.abbe_e;
     derived.push({
       key: 'abbe_e',
@@ -257,6 +267,8 @@ const EXTRA_LABELS: Record<string, string> = {
   phosphate_resistance: 'Phosphate resistance PR',
   shear_modulus: 'Shear modulus G',
   softening_point: 'Softening point',
+  annealing_point: 'Annealing point',
+  strain_point: 'Strain point',
   thermal_conductivity: 'Thermal conductivity',
   specific_heat: 'Specific heat',
   stress_optical_coefficient: 'Stress-optical coefficient',
@@ -383,14 +395,22 @@ function sha256(buf: Buffer | Uint8Array | string): string {
 }
 
 function main() {
-  // 1. ingest: archived AGF catalogs merged with hand-curated seeds (§8.1)
+  // 1. ingest: archived AGF catalogs merged with hand-curated seeds (§8.1),
+  //    plus the MatWeb datasheet extractions for Corning specialty glasses
   const ingest = buildGlassList(RAW);
   for (const line of ingest.report) console.log(`INGEST ${line}`);
+  const matweb = buildMatwebGlasses(path.join(RAW, 'matweb-corning.json'));
+  for (const line of matweb.report) console.log(`INGEST ${line}`);
+  for (const s of matweb.sources) {
+    allSources.push(s);
+    sourceByRef.set(s.ref, s);
+  }
+  ingest.glasses.push(...matweb.glasses);
 
   // 2. validate (§8.2). Policy: a failing record is REJECTED with a report,
   //    not silently kept and not allowed to abort the whole catalog — unless
   //    the failure rate suggests a parser/format problem.
-  const report = validateSeed(ingest.glasses, sources);
+  const report = validateSeed(ingest.glasses, allSources);
   const maxWarn = 25;
   report.warnings.slice(0, maxWarn).forEach((w) => console.warn(`WARN  ${w}`));
   if (report.warnings.length > maxWarn) {
@@ -572,7 +592,7 @@ function main() {
   artifacts['properties.json'] = writeJson('properties.json', properties);
   artifacts['sources.json'] = writeJson('sources.json', {
     version: 1,
-    sources: sources.map((s) => sourceOut(s.ref)),
+    sources: allSources.map((s) => sourceOut(s.ref)),
   });
   let detailBytes = 0;
   const detailHashes: string[] = [];

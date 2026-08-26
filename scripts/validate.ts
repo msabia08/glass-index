@@ -88,7 +88,7 @@ export function validateSeed(
       const tab = g.props.find(
         (m) =>
           m.key === 'refractive_index' &&
-          Math.abs(Number(m.conditions?.wavelength_nm) - SPECTRAL_LINES.d) < 0.01,
+          Math.abs(Number(m.conditions?.wavelength_nm) - SPECTRAL_LINES.d) < 0.05,
       );
       if (tab?.value !== undefined) {
         const r = evaluateAtNm(

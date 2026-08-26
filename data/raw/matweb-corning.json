@@ -1,0 +1,2081 @@
+[
+ {
+  "file": "96% Silica Consolidated Reconstructed Glass.pdf",
+  "title": "96% Silica Consolidated Reconstructed Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=a028dc09086e4e6f9885e90ae49ecc32",
+  "matwebCode": "BGLAS2 / 171",
+  "materialNotes": "Consolidated glass is produced from porous/leached glass by consolidating/sintering to a non-porous clear glass through heat treatment above 1200°C. Used in demanding specialty applications for its strength, optics, electrical resistivity, and temperature and chemical resistance.",
+  "density": 2.18,
+  "cte": [
+   {
+    "value": 0.75,
+    "tMinC": 0,
+    "tMaxC": 300
+   }
+  ],
+  "annealingC": 1020,
+  "maxServiceC": 900,
+  "refractiveIndex": [
+   {
+    "value": 1.458,
+    "wavelengthNm": null,
+    "line": null
+   }
+  ],
+  "knoop": {
+   "value": 487,
+   "loadG": 100
+  },
+  "youngsGpa": 68,
+  "shearGpa": 28,
+  "poisson": 0.19,
+  "thermalConductivityWmK": 1.38,
+  "specificHeatJgK": 0.75,
+  "anomalies": "Knoop printed as bare 487 with comment 'kg/mm²; 100-g load'. Max service temperature in air also lists >= 1200 °C intermittent; 900 °C continuous recorded. No manufacturer credit line printed."
+ },
+ {
+  "file": "Accuratus MACOR Machinable Glass Ceramic.pdf",
+  "title": "Accuratus MACOR Machinable Glass Ceramic",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=7e5e8f5aae28433ea61febe328a9efde",
+  "matwebCode": "CACCUR02 / 129645",
+  "providedBy": "Information provided by Accuratus.",
+  "materialNotes": "Macor is cast as a two phase glass; heat treatment crystallizes one phase, giving glass-like and ceramic-like character. Machinable, low thermal conductivity, low dielectric constant, high electrical resistance, hermetic, no post-machining firing. Usable in air to 1000°C; fluorine evolution in vacuum above 600°C.",
+  "density": 2.52,
+  "cte": [
+   {
+    "value": 12.6,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "maxServiceC": 1000,
+  "youngsGpa": 66.9,
+  "shearGpa": 25.5,
+  "poisson": 0.29,
+  "fractureToughness": {
+   "value": 1.53,
+   "method": null
+  },
+  "thermalConductivityWmK": 1.5,
+  "specificHeatJgK": 0.79,
+  "color": "White",
+  "anomalies": "Max service temperature 1000 °C carries comment 'no load'. CTE printed with no temperature range."
+ },
+ {
+  "file": "Advanced Ceramics ACL 2087 Lithium Alumino-Silicate.pdf",
+  "title": "Advanced Ceramics ACL 2087 Lithium Alumino-Silicate",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=2b44726f14fc46059e98e26c082c3db1",
+  "matwebCode": "CADVC08 / 472",
+  "providedBy": "Information provided by Advanced Ceramics Limited (ACL)",
+  "materialNotes": "A high strength glass-ceramic suitable for sealing to 17% chrome-iron or Nilo 48",
+  "density": 2.4,
+  "cte": [
+   {
+    "value": 11.7,
+    "tMinC": 20,
+    "tMaxC": 800
+   },
+   {
+    "value": 93,
+    "tMinC": 20,
+    "tMaxC": 100
+   }
+  ],
+  "youngsGpa": 82.7,
+  "anomalies": "CTE of 93.0 µm/m-°C over 20-100 °C is implausibly high versus 11.7 over 20-800 °C on the same sheet — likely a database entry error (possibly 9.3), recorded as printed. Sheet also lists Hardness Rockwell 45 N = 75 (no schema field)."
+ },
+ {
+  "file": "Advanced Ceramics ACL 2088 Zinc Alumino-Silicate.pdf",
+  "title": "Advanced Ceramics ACL 2088 Zinc Alumino-Silicate",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=e661cd4991b14933aa4315602ac1f21c",
+  "matwebCode": "CADVC04 / 468",
+  "providedBy": "Information provided by Advanced Ceramics Limited (ACL)",
+  "materialNotes": "A low expansion glass-ceramic suitable for sealing to molybdenum.",
+  "density": 3.1,
+  "cte": [
+   {
+    "value": 4.7,
+    "tMinC": 20,
+    "tMaxC": 520
+   }
+  ],
+  "youngsGpa": 84
+ },
+ {
+  "file": "Advanced Ceramics ACL 2089 Cordierite.pdf",
+  "title": "Advanced Ceramics ACL 2089 Cordierite",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=1797e06df62c4d859f80c15a5ff083b9",
+  "matwebCode": "CADVC05 / 469",
+  "providedBy": "Information provided by Advanced Ceramics Limited (ACL)",
+  "materialNotes": "Cordierite glass-ceramic has good thermal shock properties and is suitable for heat resistant components which undergo rapid thermal cycling.",
+  "density": 1.8,
+  "cte": [
+   {
+    "value": 1.6,
+    "tMinC": 20,
+    "tMaxC": 520
+   }
+  ],
+  "maxServiceC": 1100,
+  "thermalConductivityWmK": 2,
+  "anomalies": "Water Absorption 15% with comment 'Porosity' — unusually porous for a glass-ceramic; density 1.80 g/cc consistent with high porosity. Max service temperature comment 'No Load Condition'."
+ },
+ {
+  "file": "Advanced Ceramics MEXIM C ACL 2091.pdf",
+  "title": "Advanced Ceramics MEXIM C ACL 2091",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=8173073bc99845f6a898c482df0df4d9",
+  "matwebCode": "CADVC07 / 471",
+  "providedBy": "Information provided by Advanced Ceramics Limited (ACL)",
+  "materialNotes": "Mexim C is specially formulated to give an expansion closely matched to copper. High electrical insulation and good mechanical strength; used as a conformal insulating layer on copper substrates and in conventional electrical lead-throughs.",
+  "density": 3.142,
+  "cte": [
+   {
+    "value": 16.5,
+    "tMinC": 20,
+    "tMaxC": 700
+   },
+   {
+    "value": 17.7,
+    "tMinC": 20,
+    "tMaxC": 700
+   }
+  ],
+  "anomalies": "CTE printed as a range '16.5 - 17.7 µm/m-°C' over 20.0 - 700 °C; recorded as two entries for the range endpoints."
+ },
+ {
+  "file": "Advanced Ceramics ZEMAT® ACL 2090 - Zero Expansion Glass-Ceramic.pdf",
+  "title": "Advanced Ceramics ZEMAT® ACL 2090 - Zero Expansion Glass-Ceramic",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=32b4e82b743d4e0a90f41f09c083199c",
+  "matwebCode": "CADVC06 / 470",
+  "providedBy": "Information provided by Advanced Ceramics Limited (ACL)",
+  "materialNotes": "\"Zero Expansion\" glass-ceramic is a transparent material for applications requiring ultra-low thermal expansion. Primary crystal phase is a s-eucryptite (Li2O·Al2O3·2SiO2) solid solution; crystal size limited to 50-100 nm for high transparency in the visible and near infra-red.",
+  "density": 2.53,
+  "cte": [
+   {
+    "value": 0.5,
+    "tMinC": 20,
+    "tMaxC": 100
+   }
+  ],
+  "refractiveIndex": [
+   {
+    "value": 1.54,
+    "wavelengthNm": null,
+    "line": null
+   }
+  ],
+  "vickers": {
+   "value": 205,
+   "loadG": null
+  },
+  "youngsGpa": 89.6,
+  "shearGpa": 36,
+  "poisson": 0.24,
+  "thermalConductivityWmK": 1.17,
+  "specificHeatJgK": 0.79,
+  "transmissionSummary": "Transmission, Visible 90%; comment 'transparent; thickness not quantified'",
+  "anomalies": "Vickers hardness comment reads 'kg.mm2' (a unit note, not an indentation load; no load printed). Shear modulus flagged 'Calculated' on the sheet. Thermal conductivity and specific heat quoted at 50 °C."
+ },
+ {
+  "file": "Aremco AREMCOLOX™ 502-600 Machinable Glass Ceramic.pdf",
+  "title": "Aremco AREMCOLOX™ 502-600 Machinable Glass Ceramic",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=53b3077cc5954db4baa3b765a63b803a",
+  "matwebCode": "CAREM01 / 542",
+  "materialNotes": "Recommended for high dielectric and mechanical strength requirements and temperatures to 1100 ºF (593 ºC). Used for high voltage insulators, lamp housings, insulation sleeves and washers, thermal switches, and radiation parts. Readily machined and no firing required.",
+  "density": 2.8,
+  "cte": [
+   {
+    "value": 10.4,
+    "tMinC": 20,
+    "tMaxC": null
+   }
+  ],
+  "maxServiceC": 593,
+  "thermalConductivityWmK": 1.3,
+  "anomalies": "Density row is labeled 'Specific Gravity 2.80 g/cc'. CTE quoted at a single temperature (20.0 °C), not a range. Max service temperature 593 °C listed identically for air (oxidizing), inert, and vacuum. Material Notes contain a garbled character in the plate thickness range ('?\" to 1\"'). No manufacturer credit line printed."
+ },
+ {
+  "file": "Aremco AREMCOLOX™ 502-800 Macor® Machinable Glass Ceramic, MGC.pdf",
+  "title": "Aremco AREMCOLOX™ 502-800 Macor® Machinable Glass Ceramic, MGC",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=77e4ff80007845fcba6c30d4d11fe13d",
+  "matwebCode": "CAREM12 / 553",
+  "materialNotes": "Recommended to 1472°F (800°C), peaks to 1832°F (1000°C). Low thermal conductivity, high strength, high electrical insulation, zero porosity, non-wetting; CTE similar to most metals and sealing glasses. Machines to 0.0005\" tolerances. Used for ultra high vacuum, aerospace, nuclear, fixturing, medical.",
+  "density": 2.52,
+  "cte": [
+   {
+    "value": 12.6,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "maxServiceC": 800,
+  "thermalConductivityWmK": 1.5,
+  "anomalies": "CTE printed with no temperature range. Max service temperature 800 °C listed for air (oxidizing), inert, and vacuum. Sheet also lists Hardness Rockwell A = 48 (no schema field). No manufacturer credit line printed; Material Notes contain typos ('wielding', 'fro 1/16\"')."
+ },
+ {
+  "file": "Astro Met Macor® Machinable Glass Ceramic.pdf",
+  "title": "Astro Met Macor® Machinable Glass Ceramic",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=c573cac2bd97473288f5e9edd3a07cae",
+  "matwebCode": "CASTR04 / 632",
+  "materialNotes": "Macor is a machinable glass-ceramic, a product of Corning Incorporated, stocked, distributed and fabricated by Astro Met, Inc. High dielectric strength, no out-gassing, essentially zero porosity, low helium permeation; thermally stable with metal-like thermal expansion. Can be sealed, metallized and brazed; machinable with ordinary metalworking tools.",
+  "density": 2.52,
+  "cte": [
+   {
+    "value": 9.4,
+    "tMinC": 20,
+    "tMaxC": null
+   }
+  ],
+  "maxServiceC": 1000,
+  "knoop": {
+   "value": 250,
+   "loadG": null
+  },
+  "anomalies": "CTE 9.40 quoted at a single temperature (20.0 °C), not a range — differs from the 12.6 (no range) printed on the other two Macor sheets. Knoop hardness printed with no load. Max service temperature comment 'no load'. No explicit 'Information provided by' credit line (notes credit Corning as producer, Astro Met as fabricator)."
+ },
+ {
+  "file": "Borosilicate Glass.pdf",
+  "title": "Borosilicate Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=b0dbbac859444ffe98307f24ffd4c6a2&ckck=1",
+  "matwebCode": "BGLAS0 / 169",
+  "materialNotes": "Properties will vary somewhat, depending on exact composition. Borosilicate glass is noted for its low thermal expansion and chemical resistance. Therefore it is used frequently in laboratory equipment and near heat sources such as lamps.",
+  "density": 2.4,
+  "cte": [
+   {
+    "value": 4,
+    "tMinC": 0,
+    "tMaxC": 300
+   }
+  ],
+  "softeningC": 800,
+  "knoop": {
+   "value": 4.1,
+   "loadG": null
+  },
+  "fractureToughness": {
+   "value": 0.77,
+   "method": null
+  },
+  "thermalConductivityWmK": 1.1,
+  "anomalies": "Knoop Microhardness printed as 4.1 with comment 'GPa' (pressure units, not an HK number). Modulus of Elasticity printed as a range 60.0-64.0 GPa, so single-number youngsGpa omitted. The 800 C value is printed under 'Melting Point' with comment 'Softening Point'; recorded here as softening point."
+ },
+ {
+  "file": "CeramTec Ceramtape GC Glass Ceramic.pdf",
+  "title": "CeramTec Ceramtape GC Glass Ceramic",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=c00994cd9e48429f92782ab0c2fd94e5",
+  "matwebCode": "CCERA969 / 107569",
+  "materialNotes": "LTCC ceramic film developed by CeramTec AG's Electronics division; almost shrinkage-free sintering enables highly complex multilayer assemblies for electronics (automotive motor-management/ABS, Bluetooth, medical, consumer). Ceramtape GC is a glass ceramic made of alumina and anorthite.",
+  "anomalies": "All key properties are printed only as ranges: fired density 2.87-2.97 g/cc, green bulk density 1.63-1.93 g/cc, CTE 4.90-5.70 um/m-C (2-layer laminate, direction-dependent), thermal conductivity 1.20-3.20 W/m-K; single-number schema fields therefore omitted. Sheet content is mostly electrical/processing data (flexural strength >=170 MPa, dielectric constant 7.3-8.5 @1 MHz, shrinkage ~17.5-21.9%) outside this schema."
+ },
+ {
+  "file": "Corning 0159 Lead Barium Crushed_Powdered Glass.pdf",
+  "title": "Corning 0159 Lead Barium Crushed/Powdered Glass (discontinued **)",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=5335f7095f8143c2aaa6245e5ea23f4b",
+  "matwebCode": "CCORNG00 / 732",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Available in mesh sizes 4 through 325 and can be customized. Used for sealing and other applications.",
+  "density": 3.37,
+  "cte": [
+   {
+    "value": 9.52,
+    "tMinC": 0,
+    "tMaxC": 300
+   }
+  ],
+  "softeningC": 645,
+  "annealingC": 464,
+  "strainC": 423,
+  "anomalies": "CTE row is printed twice with the identical value 9.52 um/m-C @0-300 C; recorded once. Material flagged as discontinued by MatWeb."
+ },
+ {
+  "file": "Corning 0211 Zinc Borosilicate Glass.pdf",
+  "title": "Corning 0211 Zinc Borosilicate Glass (discontinued **)",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=452c36fd32614650bc4e4b8bef78cd5c",
+  "matwebCode": "CCORNG01 / 733",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Produced in extremely thin sheets. Also available crushed/powdered for sealing and other uses.",
+  "density": 2.53,
+  "cte": [
+   {
+    "value": 7.38,
+    "tMinC": 0,
+    "tMaxC": 300
+   }
+  ],
+  "softeningC": 720,
+  "annealingC": 550,
+  "strainC": 508,
+  "refractiveIndex": [
+   {
+    "value": 1.523,
+    "wavelengthNm": 589.3,
+    "line": null
+   }
+  ],
+  "anomalies": "Material flagged as discontinued by MatWeb."
+ },
+ {
+  "file": "Corning 1.6 _ 41 BLANC TC Medium index glass, Chemtemperable.pdf",
+  "title": "Corning 1.6 / 41 BLANC TC Medium index glass, Chemtemperable",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=c36b9b68c36f4d3d894a5d8f5e86ebfe",
+  "matwebCode": "CCORN904 / 233315",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, progressive addition",
+  "density": 2.63,
+  "cte": [
+   {
+    "value": 10,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 610,
+  "annealingC": 490,
+  "strainC": 610,
+  "refractiveIndex": [
+   {
+    "value": 1.59619,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.59684,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.6005,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.60391,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.61063,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.61149,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 41.2,
+    "type": "ve"
+   },
+   {
+    "value": 41.5,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "@2.00 mm: visible 89.5% luminous (380-780 nm, ISO 8980-3) and 89.5% blue-light factor (380-500 nm); UV <=0.10% solar UV-B and 280-315 nm, 31% solar UV-A, 42% at 315-380 nm",
+  "color": "White",
+  "anomalies": "Strain point (610 C) printed equal to softening point (610 C) with annealing point 490 C below both - likely a data-entry duplication on the sheet. No temperature range printed for CTE."
+ },
+ {
+  "file": "Corning 1.7 _ 35 BLANC High index glass.pdf",
+  "title": "Corning 1.7 / 35 BLANC High index glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=74916f37f0294c7ebdc3ce9d9874fc4f",
+  "matwebCode": "CCORN905 / 233316",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, progressive addition",
+  "density": 3.21,
+  "cte": [
+   {
+    "value": 7.6,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 800,
+  "annealingC": 670,
+  "strainC": 800,
+  "refractiveIndex": [
+   {
+    "value": 1.69411,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.69506,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.7,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.70482,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.71431,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.71554,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 34.4,
+    "type": "ve"
+   },
+   {
+    "value": 34.6,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "@2.00 mm: visible 86.8% luminous (380-780 nm, ISO 8980-3) and 86.5% blue-light factor (380-500 nm); UV <=0.10% solar UV-B and 280-315 nm, 20% solar UV-A, 29% at 315-380 nm",
+  "color": "White",
+  "anomalies": "Strain point (800 C) printed equal to softening point (800 C) with annealing point 670 C below both - likely a data-entry duplication on the sheet. No temperature range printed for CTE."
+ },
+ {
+  "file": "Corning 1.7 _ 42 BLANC High index glass, low dispersion.pdf",
+  "title": "Corning 1.7 / 42 BLANC High index glass, low dispersion",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=9d922d51883b4bc2b9bd40df29efa366",
+  "matwebCode": "CCORN906 / 233317",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, progressive addition",
+  "density": 3.21,
+  "cte": [
+   {
+    "value": 8.5,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 640,
+  "annealingC": 535,
+  "strainC": 640,
+  "refractiveIndex": [
+   {
+    "value": 1.696,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.69681,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.7001,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.70502,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.71284,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.71384,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 41.4,
+    "type": "ve"
+   },
+   {
+    "value": 41.6,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "@2.00 mm: visible 87.7% luminous (380-780 nm, ISO 8980-3) and 87.5% blue-light factor (380-500 nm); UV <=0.10% solar UV-B and 280-315 nm, 40% solar UV-A, 50.5% at 315-380 nm",
+  "color": "White",
+  "anomalies": "Strain point (640 C) printed equal to softening point (640 C) with annealing point 535 C below both - likely a data-entry duplication on the sheet. No temperature range printed for CTE."
+ },
+ {
+  "file": "Corning 1.8 _ 35 BLANC High Index glass.pdf",
+  "title": "Corning 1.8 / 35 BLANC High Index glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=5827d4fc2eed4e5fbd5c83fb3031d723",
+  "matwebCode": "CCORN907 / 233318",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, progressive addition",
+  "density": 3.65,
+  "cte": [
+   {
+    "value": 9.1,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 732,
+  "annealingC": 617,
+  "strainC": 732,
+  "refractiveIndex": [
+   {
+    "value": 1.79522,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.79628,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.802,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.80749,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.81838,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.81978,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 34.4,
+    "type": "ve"
+   },
+   {
+    "value": 34.6,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "@2.00 mm: visible 84.9% luminous (380-780 nm, ISO 8980-3) and 84% blue-light factor (380-500 nm); UV <=0.10% solar UV-B and 280-315 nm, 28.5% solar UV-A, 38.5% at 315-380 nm",
+  "color": "White",
+  "anomalies": "Strain point (732 C) printed equal to softening point (732 C) with annealing point 617 C below both - likely a data-entry duplication on the sheet. No temperature range printed for CTE."
+ },
+ {
+  "file": "Corning 1.9 _ 31 Blanc Very high Index glass.pdf",
+  "title": "Corning 1.9 / 31 Blanc Very high Index glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=74fc1ed3a87844b28b06383e7d98ed13",
+  "matwebCode": "CCORN908 / 233319",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : single vision, Progressive addition",
+  "density": 3.99,
+  "cte": [
+   {
+    "value": 7.5,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 750,
+  "annealingC": 650,
+  "strainC": 750,
+  "refractiveIndex": [
+   {
+    "value": 1.87654,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.87785,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.885,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.89178,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.90543,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.90742,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 30.4,
+    "type": "ve"
+   },
+   {
+    "value": 30.6,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "@2.00 mm: visible 82.6% luminous (380-780 nm, ISO 8980-3) and 81% blue-light factor (380-500 nm); UV <=0.10% solar UV-B and 280-315 nm, 17% solar UV-A, 25% at 315-380 nm",
+  "color": "White",
+  "anomalies": "Strain point (750 C) printed equal to softening point (750 C) with annealing point 650 C below both - likely a data-entry duplication on the sheet. No temperature range printed for CTE."
+ },
+ {
+  "file": "Corning B 17 Tinted Optical Glass.pdf",
+  "title": "Corning B 17 Tinted Optical Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=6fa593a892a34884a28ff13982cdc3d6",
+  "matwebCode": "CCORN913 / 233324",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : 100 % UV absorbing glass suited for general or special purpose Tinted Glass",
+  "density": 2.55,
+  "cte": [
+   {
+    "value": 9.42,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 688,
+  "annealingC": 508,
+  "strainC": 688,
+  "refractiveIndex": [
+   {
+    "value": 1.525,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   }
+  ],
+  "transmissionSummary": "@1.90 mm: visible 16% luminous (380-780 nm) and 5.0% blue-light factor (380-500 nm); UV transmittance <=0.10% in every listed UV row (bands printed: 280-315 nm x2, 315-350 nm x2, 380-500 nm x2; comments include UV-B/UV-A t-lambda(max), t(avg), solar UV-B/UV-A factors)",
+  "color": "Brown",
+  "anomalies": "Strain point (688 C) printed equal to softening point (688 C) with annealing point 508 C below both - likely a data-entry duplication on the sheet. No temperature range printed for CTE. UV Transmittance section repeats <=0.10% rows tagged @380-500 nm even though Transmission, Visible lists 5.0% for that same band."
+ },
+ {
+  "file": "Corning B 50 Tinted Optical Glass.pdf",
+  "title": "Corning B 50 Tinted Optical Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=003aa6e8476e4eedaa27dd9b88365085",
+  "matwebCode": "CCORN914 / 233325",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Pass cited standards for traffic signal recognition at 1.9 mm thickness 100 % UV absorbing glass suited for general or special purpose Tinted glass.",
+  "density": 2.49,
+  "cte": [
+   {
+    "value": 6.81,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 645,
+  "annealingC": 493,
+  "strainC": 645,
+  "refractiveIndex": [
+   {
+    "value": 1.5213,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52171,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.52394,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.526,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52992,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.5304,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 60.53,
+    "type": "ve"
+   },
+   {
+    "value": 60.78,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "Visible: 37.9% @380-500 nm (blue light) and 53.6% @380-780 nm (luminous), 1.90 mm; UV transmittance <=0.10% for 280-315, 315-350, and 380-500 nm bands (UV-B/UV-A t-max, t-avg, solar factors), 1.90 mm",
+  "color": "Brown",
+  "anomalies": "Strain Point (645 C) printed equal to Softening Point and above Annealing Point (493 C) - physically implausible, likely data-entry error on sheet"
+ },
+ {
+  "file": "Corning Ba PC 588 Photochromic Barium Glass, Code 8082.pdf",
+  "title": "Corning Ba PC 588 Photochromic Barium Glass, Code 8082",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=2e49c3163cdc431b8c366bdf16016af8",
+  "matwebCode": "CCORN930 / 233341",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Near vision segments for fused multifocal lenses",
+  "density": 3.21,
+  "cte": [
+   {
+    "value": 6.2,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 635,
+  "annealingC": 483,
+  "strainC": 635,
+  "refractiveIndex": [
+   {
+    "value": 1.588,
+    "wavelengthNm": null,
+    "line": null
+   }
+  ],
+  "transmissionSummary": "Transmission, Visible 89.8% (no wavelength band or thickness printed)",
+  "color": "White",
+  "anomalies": "Strain Point (635 C) printed equal to Softening Point and above Annealing Point (483 C) - physically implausible, likely data-entry error on sheet"
+ },
+ {
+  "file": "Corning Ba PC 617 Photochromic Barium Glass, Code 8083.pdf",
+  "title": "Corning Ba PC 617 Photochromic Barium Glass, Code 8083",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=7d7ecfdfcc124238bb5285cbd8b0d4f9",
+  "matwebCode": "CCORN931 / 233342",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Near vision segments for fused multifocal lenses",
+  "density": 3.48,
+  "cte": [
+   {
+    "value": 6.2,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 632,
+  "annealingC": 481,
+  "strainC": 632,
+  "refractiveIndex": [
+   {
+    "value": 1.617,
+    "wavelengthNm": null,
+    "line": null
+   }
+  ],
+  "transmissionSummary": "Transmission, Visible 89% (no wavelength band or thickness printed)",
+  "color": "White",
+  "anomalies": "Strain Point (632 C) printed equal to Softening Point and above Annealing Point (481 C) - physically implausible, likely data-entry error on sheet"
+ },
+ {
+  "file": "Corning Ba PC 653 Photochromic Barium Glass, Code 8087.pdf",
+  "title": "Corning Ba PC 653 Photochromic Barium Glass, Code 8087",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=851cdb2b81494e879dc3cee189a1e122",
+  "matwebCode": "CCORN932 / 233343",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Near vision segments for fused multifocal lenses",
+  "density": 3.79,
+  "cte": [
+   {
+    "value": 6.25,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 630,
+  "annealingC": 485,
+  "strainC": 630,
+  "refractiveIndex": [
+   {
+    "value": 1.653,
+    "wavelengthNm": null,
+    "line": null
+   }
+  ],
+  "transmissionSummary": "Transmission, Visible 88% (no wavelength band or thickness printed)",
+  "color": "White",
+  "anomalies": "Strain Point (630 C) printed equal to Softening Point and above Annealing Point (485 C) - physically implausible, likely data-entry error on sheet"
+ },
+ {
+  "file": "Corning Ba PC 701 Photochromic Barium Glass, Code 8088.pdf",
+  "title": "Corning Ba PC 701 Photochromic Barium Glass, Code 8088",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=2466e16735b943909acaca6f397a6337",
+  "matwebCode": "CCORN933 / 233344",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Near vision segments for fused multifocal lenses",
+  "density": 4.08,
+  "cte": [
+   {
+    "value": 6.5,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 632,
+  "annealingC": 500,
+  "strainC": 632,
+  "refractiveIndex": [
+   {
+    "value": 1.701,
+    "wavelengthNm": null,
+    "line": null
+   }
+  ],
+  "transmissionSummary": "Transmission, Visible 86.7% (no wavelength band or thickness printed)",
+  "color": "White",
+  "anomalies": "Strain Point (632 C) printed equal to Softening Point and above Annealing Point (500 C) - physically implausible, likely data-entry error on sheet"
+ },
+ {
+  "file": "Corning Ba PC 750 Photochromic Barium Glass, Code 8218.pdf",
+  "title": "Corning Ba PC 750 Photochromic Barium Glass, Code 8218",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=f96d177758824ed79e46c75548f63a36",
+  "matwebCode": "CCORN934 / 233345",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Near vision segments for fused multifocal lenses",
+  "density": 4.45,
+  "cte": [
+   {
+    "value": 6.74,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 615,
+  "annealingC": 505,
+  "strainC": 615,
+  "refractiveIndex": [
+   {
+    "value": 1.75,
+    "wavelengthNm": null,
+    "line": null
+   }
+  ],
+  "transmissionSummary": "Transmission, Visible 85% (no wavelength band or thickness printed)",
+  "color": "White",
+  "anomalies": "Strain Point (615 C) printed equal to Softening Point and above Annealing Point (505 C) - physically implausible, likely data-entry error on sheet"
+ },
+ {
+  "file": "Corning DICHROFIL 25 TC Tinted Optical Glass.pdf",
+  "title": "Corning DICHROFIL 25 TC Tinted Optical Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=fd03ab915fd94488aa7e8e8fb11b8684",
+  "matwebCode": "CCORN912 / 233323",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : 100 % UV absorbing glass suited for general or special purpose Tinted Glass Absorbs 98% of the Solar Infrared Radiations.",
+  "density": 2.57,
+  "cte": [
+   {
+    "value": 9.5,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 700,
+  "annealingC": 525,
+  "strainC": 700,
+  "refractiveIndex": [
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   }
+  ],
+  "transmissionSummary": "Visible: 15.6% @380-500 nm (blue light) and 28% @380-780 nm (luminous); IR 2.0% @780-2000 nm (solar); UV <=0.10% @280-315 and 315-350 nm; UV-A 0.20% @380-500 nm; all at 2.00 mm",
+  "color": "Green",
+  "anomalies": "Strain Point (700 C) printed equal to Softening Point and above Annealing Point (525 C) - physically implausible, likely data-entry error on sheet"
+ },
+ {
+  "file": "Corning FUMO 15 Tinted Optical Glass.pdf",
+  "title": "Corning FUMO 15 Tinted Optical Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=7ee323eca11147788e024fc1e51bd042",
+  "matwebCode": "CCORN915 / 233326",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : 100 % UV absorbing glass suited for general or special purpose Tinted Glass. Neutral gray with good color rendition. Enhanced IR absorption. Absorbs over 90% of the solar IR radiation. Pass cited standards for traffic signal recognition at 2 mm thickness.",
+  "density": 2.53,
+  "cte": [
+   {
+    "value": 9.6,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 700,
+  "annealingC": 520,
+  "strainC": 700,
+  "refractiveIndex": [
+   {
+    "value": 1.525,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   }
+  ],
+  "transmissionSummary": "Visible: 11% @380-500 nm (blue light) and 14.6% @380-780 nm (luminous); UV transmittance <=0.10% for 280-315, 315-350, and 380-500 nm bands; all at 2.00 mm",
+  "color": "Gray",
+  "anomalies": "Strain Point (700 C) printed equal to Softening Point and above Annealing Point (520 C) - physically implausible, likely data-entry error on sheet"
+ },
+ {
+  "file": "Corning FUSIBLE PHOTOBROWN EXTRA ™ Photochromic crown glass.pdf",
+  "title": "Corning FUSIBLE PHOTOBROWN EXTRA ™ Photochromic crown glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=2f846eb9d7614bee9819cc7f92ef80e3",
+  "matwebCode": "CCORN925 / 233336",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Fused multifocal, or Progressive addition. (heat forming)",
+  "density": 2.41,
+  "cte": [
+   {
+    "value": 6.35,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 665,
+  "annealingC": 495,
+  "strainC": 665,
+  "refractiveIndex": [
+   {
+    "value": 1.52016,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52064,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52523,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52944,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52999,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 56.2,
+    "type": "ve"
+   },
+   {
+    "value": 56.4,
+    "type": "vd"
+   }
+  ],
+  "color": "Clear to medium brown.",
+  "anomalies": "Strain Point (665 C) printed equal to Softening Point and above Annealing Point (495 C) - physically implausible, likely data-entry error on sheet"
+ },
+ {
+  "file": "Corning FUSIBLE PHOTOGRAY 16 Photochromic crown glass.pdf",
+  "title": "Corning FUSIBLE PHOTOGRAY 16 Photochromic crown glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=3bc197ce3adc4f00895a2fc6b769a0e6",
+  "matwebCode": "CCORN926 / 233337",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Progressive addition. (heat forming)",
+  "density": 2.7,
+  "cte": [
+   {
+    "value": 6,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 685,
+  "annealingC": 530,
+  "strainC": 685,
+  "refractiveIndex": [
+   {
+    "value": 1.59629,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.59694,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.6005,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.60151,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.60387,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.61123,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 42,
+    "type": "ve"
+   },
+   {
+    "value": 42.2,
+    "type": "vd"
+   }
+  ],
+  "color": "Clear to medium gray",
+  "anomalies": "Strain Point (685 C) printed equal to Softening Point and above Annealing Point (530 C) - physically implausible, likely data-entry error. Refractive index sequence non-monotonic as printed: F line (1.60151 @486.1 nm) is below e line (1.60387 @546.1 nm); nF as printed is inconsistent with the printed Abbe vd 42.2 ((nd-1)/(nF-nC) would give ~115), suggesting the F-line value is misprinted on the sheet"
+ },
+ {
+  "file": "Corning FUSIBLE PHOTOGRAY EXTRA ™ Photochromic crown glass.pdf",
+  "title": "Corning FUSIBLE PHOTOGRAY EXTRA ™ Photochromic crown glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=ba8fb510743e4473b864d6c38089d3e1",
+  "matwebCode": "CCORN924 / 233335",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Fused multifocal, or Progressive addition. (heat forming)",
+  "density": 2.41,
+  "cte": [
+   {
+    "value": 6.35,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 665,
+  "annealingC": 495,
+  "strainC": 665,
+  "refractiveIndex": [
+   {
+    "value": 1.52021,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52063,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52518,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52938,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52989,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 56.7,
+    "type": "ve"
+   },
+   {
+    "value": 57,
+    "type": "vd"
+   }
+  ],
+  "color": "Clear to medium gray",
+  "anomalies": "Strain Point (665 °C) equals Softening Point (665 °C) and exceeds Annealing Point (495 °C); strain point should normally be below annealing point."
+ },
+ {
+  "file": "Corning FUSIBLE PHOTOGRAY THIN&DARK ™ Wide range photochromic glass for thin lenses.pdf",
+  "title": "Corning FUSIBLE PHOTOGRAY THIN&DARK ™ Wide range photochromic glass for thin lenses",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=78d567af902544228e13345b9110ef4b",
+  "matwebCode": "CCORN927 / 233338",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Fused multifocal, or Progressive addition. (heat forming)",
+  "density": 2.38,
+  "cte": [
+   {
+    "value": 6.22,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 634,
+  "annealingC": 493,
+  "strainC": 634,
+  "refractiveIndex": [
+   {
+    "value": 1.52021,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52063,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52518,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52938,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52989,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 56.7,
+    "type": "ve"
+   },
+   {
+    "value": 57,
+    "type": "vd"
+   }
+  ],
+  "color": "Clear to dark gray",
+  "anomalies": "Strain Point (634 °C) equals Softening Point (634 °C) and exceeds Annealing Point (493 °C); strain point should normally be below annealing point. Refractive index table is identical to FUSIBLE PHOTOGRAY EXTRA sheet."
+ },
+ {
+  "file": "Corning G 50 Tinted Optical Glass.pdf",
+  "title": "Corning G 50 Tinted Optical Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=b7e2115178514efd9a0cee62c2514bc3",
+  "matwebCode": "CCORN916 / 233327",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Pass cited standards for traffic signal recognition at 1.9 mm thickness 100 % UV absorbing glass suited for general or special purpose Tinted glass.",
+  "density": 2.48,
+  "cte": [
+   {
+    "value": 6.74,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 645,
+  "annealingC": 492,
+  "strainC": 645,
+  "refractiveIndex": [
+   {
+    "value": 1.52061,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52102,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.52328,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52532,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52926,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52974,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 60.24,
+    "type": "ve"
+   },
+   {
+    "value": 60.49,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "Visible: 49.6% luminous (380-780 nm) and 50% blue-light factor (380-500 nm) at 1.90 mm; UV <=0.10% for UV-B (280-315 nm), solar UV-B (315-350 nm), and UV-A/solar UV-A (380-500 nm) at 1.90 mm",
+  "color": "Gray",
+  "anomalies": "Strain Point (645 °C) equals Softening Point (645 °C) and exceeds Annealing Point (492 °C); strain point should normally be below annealing point. Sheet labels 380-500 nm rows as 'UV-A' in the UV Transmittance section though that band is visible blue light."
+ },
+ {
+  "file": "Corning GREY 17 Tinted Optical Glass.pdf",
+  "title": "Corning GREY 17 Tinted Optical Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=f3a9aeb2db3141178052a3c3ffdf0f4e",
+  "matwebCode": "CCORN917 / 233328",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : 100 % UV absorbing glass suited for general or special purpose Tinted Glass Pass cited standards for traffic signal recognition at 1.9 mm thickness",
+  "density": 2.52,
+  "cte": [
+   {
+    "value": 9.62,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 683,
+  "annealingC": 526,
+  "strainC": 683,
+  "refractiveIndex": [
+   {
+    "value": 1.52323,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52366,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.52618,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52853,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.53312,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.53367,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 52.8,
+    "type": "ve"
+   },
+   {
+    "value": 53.2,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "Visible: 17% luminous (380-780 nm) and 13% blue-light factor (380-500 nm) at 1.90 mm; UV <=0.10% (280-315 nm and 315-350 nm) and <=0.50% UV-A/solar UV-A (380-500 nm) at 1.90 mm",
+  "color": "Gray",
+  "anomalies": "Strain Point (683 °C) equals Softening Point (683 °C) and exceeds Annealing Point (526 °C); strain point should normally be below annealing point."
+ },
+ {
+  "file": "Corning GX 15 Tinted Optical Glass.pdf",
+  "title": "Corning GX 15 Tinted Optical Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=c0b417e5c92e4bb798bbb25a93001e12",
+  "matwebCode": "CCORN909 / 233320",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : 100 % UV absorbing glass suited for general or special purpose Tinted Glass Pass cited standards for traffic signal recognition at 1.8 mm thickness",
+  "density": 2.56,
+  "cte": [
+   {
+    "value": 9.1,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 705,
+  "annealingC": 540,
+  "strainC": 705,
+  "refractiveIndex": [
+   {
+    "value": 1.525,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   }
+  ],
+  "transmissionSummary": "Visible: 14% luminous (380-780 nm, ISO 8980-3) and 11% blue-light factor (380-500 nm) at 1.80 mm; UV <=0.10% (280-315 nm and 315-350 nm) and <=0.50% UV-A/solar UV-A (380-500 nm) at 1.80 mm",
+  "color": "Gray",
+  "anomalies": "Strain Point (705 °C) equals Softening Point (705 °C) and exceeds Annealing Point (540 °C); strain point should normally be below annealing point."
+ },
+ {
+  "file": "Corning LXP GREEN Tinted Optical Glass.pdf",
+  "title": "Corning LXP GREEN Tinted Optical Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=170f26df2e144846847fed858d1a667e",
+  "matwebCode": "CCORN918 / 233329",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : 100 % UV absorbing glass suited for general or special purpose Tinted glass. Pass cited standards for traffic signal recognition at 1.8 mm thickness",
+  "density": 2.5,
+  "cte": [
+   {
+    "value": 8.6,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 703,
+  "annealingC": 528,
+  "strainC": 703,
+  "refractiveIndex": [
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   }
+  ],
+  "transmissionSummary": "Visible: 15% luminous (380-780 nm) and 10% blue-light factor (380-500 nm) at 1.80 mm; IR (solar) 1.0% (780-2000 nm) at 2.00 mm; UV <=0.10% (280-315 nm and 315-350 nm) and <=0.50% UV-A/solar UV-A (380-500 nm) at 1.80 mm",
+  "color": "Green",
+  "anomalies": "Strain Point (703 °C) equals Softening Point (703 °C) and exceeds Annealing Point (528 °C); strain point should normally be below annealing point. IR transmittance quoted at 2.00 mm thickness while all other transmission values are at 1.80 mm."
+ },
+ {
+  "file": "Corning N-BX 15 Tinted Optical Glass.pdf",
+  "title": "Corning N-BX 15 Tinted Optical Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=1c56a9970fcc4224b607fb1b5e871469",
+  "matwebCode": "CCORN910 / 233321",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : 100 % UV absorbing glass suited for general or special purpose Tinted Glass",
+  "density": 2.56,
+  "cte": [
+   {
+    "value": 92.4,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 692,
+  "annealingC": 509,
+  "strainC": 692,
+  "refractiveIndex": [
+   {
+    "value": 1.525,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   }
+  ],
+  "transmissionSummary": "Visible: 14.5% luminous (380-780 nm) and 4.0% blue-light factor (380-500 nm) at 1.90 mm; UV <=0.10% for all listed bands (280-315, 315-350, 380-500 nm) at 1.90 mm",
+  "color": "Brown",
+  "anomalies": "CTE printed as 92.4 µm/m-°C, roughly 10x typical silicate glass values (likely a decimal error on the sheet; recorded as printed). Strain Point (692 °C) equals Softening Point (692 °C) and exceeds Annealing Point (509 °C)."
+ },
+ {
+  "file": "Corning PHOTOBROWN 16_45 High index photochromic crown glass.pdf",
+  "title": "Corning PHOTOBROWN 16/45 High index photochromic crown glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=75cc147a5af74e27ac4ce5dc2269870e",
+  "matwebCode": "CCORN923 / 233334",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, progressive addition",
+  "density": 2.8,
+  "cte": [
+   {
+    "value": 6.05,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 705,
+  "annealingC": 545,
+  "strainC": 705,
+  "refractiveIndex": [
+   {
+    "value": 1.59692,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.59957,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.6009,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.604,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.61004,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.61081,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 45.5,
+    "type": "ve"
+   },
+   {
+    "value": 45.7,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "At 2.00 mm: luminous (380-780 nm) 29% darkened / 88% heat faded; blue-light factor (380-500 nm) 22% darkened / 81% heat faded; solar UV-B <=0.10% both states; solar UV-A 1.5% darkened / 6.5% heat faded",
+  "color": "Clear to medium brown",
+  "anomalies": "Strain Point (705 °C) equals Softening Point (705 °C) and exceeds Annealing Point (545 °C); strain point should normally be below annealing point."
+ },
+ {
+  "file": "Corning PHOTOBROWN EXTRA™ Photochromic crown glass_.pdf",
+  "title": "Corning PHOTOBROWN EXTRA™ Photochromic crown glass.",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=a2ec940236d94af0967af50543a6dd1d",
+  "matwebCode": "CCORN920 / 233331",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, G&P progressive addition.",
+  "density": 2.41,
+  "cte": [
+   {
+    "value": 6.35,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 665,
+  "annealingC": 495,
+  "strainC": 665,
+  "refractiveIndex": [
+   {
+    "value": 1.52016,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52064,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52523,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52944,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52999,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 56.2,
+    "type": "ve"
+   },
+   {
+    "value": 56.4,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "At 2.00 mm: luminous (380-780 nm) 29% darkened / 89% faded; blue-light factor (380-500 nm) 21.5% darkened / 81.5% faded; solar UV-B <=0.10% both states; solar UV-A 2.0% darkened / 6.0% faded",
+  "color": "Clear to medium brown",
+  "anomalies": "Strain Point (665 °C) equals Softening Point (665 °C) and exceeds Annealing Point (495 °C); strain point should normally be below annealing point."
+ },
+ {
+  "file": "Corning PHOTOGRAY 16 High Index Photochromic crown glass.pdf",
+  "title": "Corning PHOTOGRAY 16 High Index Photochromic crown glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=4a60562f209f4175976185f621d95099",
+  "matwebCode": "CCORN922 / 233333",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, G&P progressive addition.",
+  "density": 2.7,
+  "cte": [
+   {
+    "value": 6,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 685,
+  "annealingC": 530,
+  "strainC": 685,
+  "refractiveIndex": [
+   {
+    "value": 1.59629,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.59694,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.6005,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.60151,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.60387,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.61123,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 42,
+    "type": "ve"
+   },
+   {
+    "value": 42.2,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "At 2.00 mm: luminous (380-780 nm) 32% darkened / 88% heat faded; blue-light factor (380-500 nm) 31% darkened / 77% heat faded; solar UV-B <=0.10% both states; solar UV-A 1.5% darkened / 4.0% heat faded",
+  "color": "Clear to medium gray",
+  "anomalies": "Strain Point (685 °C) equals Softening Point (685 °C) and exceeds Annealing Point (530 °C). Refractive index for F line (1.60151 @ 486.1 nm) is lower than the e line (1.60387 @ 546.1 nm), violating normal dispersion — likely a data entry error on the sheet (values recorded as printed)."
+ },
+ {
+  "file": "Corning PHOTOGRAY EXTRA™ Photochromic crown glass_.pdf",
+  "title": "Corning PHOTOGRAY EXTRA™ Photochromic crown glass.",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=9dcb5b59338d497d8f6bac4986625c25",
+  "matwebCode": "CCORN919 / 233330",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, G&P progressive addition.",
+  "density": 2.41,
+  "cte": [
+   {
+    "value": 6.35,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 665,
+  "annealingC": 495,
+  "strainC": 665,
+  "refractiveIndex": [
+   {
+    "value": 1.52021,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52063,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52518,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52938,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52989,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 56.7,
+    "type": "ve"
+   },
+   {
+    "value": 57,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "At 2.00 mm: luminous 91% (380-780 nm); blue light 86% (380-500 nm); UV <=0.10% t(max)/t(avg) (280-315 nm) and Solar UV-B <=0.10% (315-350 nm); t(max) 7.0% (315-350 nm); Solar UV-A 7.5% and t(avg) 11% (380-500 nm)",
+  "color": "Clear to medium gray",
+  "anomalies": "Strain Point (665 °C) printed equal to Softening Point and above Annealing Point (495 °C) — physically implausible, likely a data-entry error. Solar UV-A transmission factor listed at 380-500 nm band, which overlaps visible rather than UV-A."
+ },
+ {
+  "file": "Corning PHOTOGRAY THIN & DARK™ Wide range photochromic glass for thin lenses.pdf",
+  "title": "Corning PHOTOGRAY THIN & DARK™ Wide range photochromic glass for thin lenses",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=000e49dbd96f41cebb6836ccf5883e63",
+  "matwebCode": "CCORN921 / 233332",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, G&P progressive addition",
+  "density": 2.38,
+  "cte": [
+   {
+    "value": 6.22,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 634,
+  "annealingC": 493,
+  "strainC": 634,
+  "refractiveIndex": [
+   {
+    "value": 1.52021,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52063,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52518,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52938,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52989,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 56.7,
+    "type": "ve"
+   },
+   {
+    "value": 57,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "At 2.00 mm: luminous 91% faded / 14% darkened (380-780 nm); blue light 86.5% faded / 14% darkened (380-500 nm); Solar UV-B <=0.10% faded and darkened; Solar UV-A 9.5% faded / 1.0% darkened; t(max) 315-350 nm: 10% faded / 1.0% darkened; t(moy) 380-500 nm: 13% faded / 1.5% darkened",
+  "color": "Clear to Dark gray",
+  "anomalies": "Strain Point (634 °C) printed equal to Softening Point and above Annealing Point (493 °C) — physically implausible, likely a data-entry error. Some transmission comments use French 't(moy)' (average)."
+ },
+ {
+  "file": "Corning QE Chemtemperable, crown glass.pdf",
+  "title": "Corning QE Chemtemperable, crown glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=526ad96a53c944a59e8d57803036095d",
+  "matwebCode": "CCORN902 / 233313",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Molds for organic ophthalmic lenses",
+  "density": 2.62,
+  "cte": [
+   {
+    "value": 9.5,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 735,
+  "annealingC": 545,
+  "strainC": 735,
+  "refractiveIndex": [
+   {
+    "value": 1.5231,
+    "wavelengthNm": null,
+    "line": "nd"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 57.1,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "Luminous visible transmission 91.5% at 2.00 mm thickness (no wavelength band printed)",
+  "color": "White",
+  "anomalies": "Strain Point (735 °C) printed equal to Softening Point and above Annealing Point (545 °C) — physically implausible, likely a data-entry error."
+ },
+ {
+  "file": "Corning QE FUS Chemtemperable, crown glass.pdf",
+  "title": "Corning QE FUS Chemtemperable, crown glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=3b351100557246d88938cd01c04e3410",
+  "matwebCode": "CCORN903 / 233314",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Fused multifocal molds for organic ophthalmic lenses",
+  "density": 2.62,
+  "cte": [
+   {
+    "value": 9.5,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 735,
+  "annealingC": 545,
+  "strainC": 735,
+  "refractiveIndex": [
+   {
+    "value": 1.5231,
+    "wavelengthNm": null,
+    "line": "nd"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 57.1,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "Luminous visible transmission 91.5% at 2.00 mm thickness (no wavelength band printed)",
+  "color": "White",
+  "anomalies": "Strain Point (735 °C) printed equal to Softening Point and above Annealing Point (545 °C) — physically implausible, likely a data-entry error. All printed property values identical to Corning QE sheet."
+ },
+ {
+  "file": "Corning Unicrown Chemtemperable, UV absorbing crown glass.pdf",
+  "title": "Corning Unicrown Chemtemperable, UV absorbing crown glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=90b44c6ef1754e478ac23bb3d1a00dd3",
+  "matwebCode": "CCORN900 / 233311",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, progressive addition.",
+  "density": 2.61,
+  "cte": [
+   {
+    "value": 9.3,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 710,
+  "annealingC": 520,
+  "strainC": 710,
+  "refractiveIndex": [
+   {
+    "value": 1.5203,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52073,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52512,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52918,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52969,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 58.5,
+    "type": "ve"
+   },
+   {
+    "value": 58.8,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "At 2.00 mm: luminous 95.1% (380-780 nm; ISO 8980-3); blue light 95.1% (380-500 nm); Solar UV-B <=0.10% (280-315 nm); Solar UV-A 35%; 47% at 315-380 nm",
+  "color": "White",
+  "anomalies": "Strain Point (710 °C) printed equal to Softening Point and above Annealing Point (520 °C) — physically implausible, likely a data-entry error. Luminous transmission 95.1% is unusually high for uncoated glass (Fresnel losses normally limit to ~92%)."
+ },
+ {
+  "file": "Corning UV Clear Chemtemperable, 100 % UV absorbing crown glass.pdf",
+  "title": "Corning UV Clear Chemtemperable, 100 % UV absorbing crown glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=ba675b651f234df88807dfdd6a303cd2",
+  "matwebCode": "CCORN901 / 233312",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Ophthalmic lenses : Single vision, G&P progressive addition.",
+  "density": 2.48,
+  "cte": [
+   {
+    "value": 6.8,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 655,
+  "annealingC": 502,
+  "strainC": 655,
+  "refractiveIndex": [
+   {
+    "value": 1.5204,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52085,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.5231,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52519,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52916,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52966,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 58.5,
+    "type": "ve"
+   },
+   {
+    "value": 58.8,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "At 2.00 mm: luminous 91% (380-780 nm; ISO 8980-3); blue light 88% (380-500 nm); UV <=0.10% for Solar UV-B, Solar UV-A, 315-380 nm and 280-315 nm bands",
+  "color": "White",
+  "anomalies": "Strain Point (655 °C) printed equal to Softening Point and above Annealing Point (502 °C) — physically implausible, likely a data-entry error."
+ },
+ {
+  "file": "Corning UV DG 37 Tinted Optical Glass.pdf",
+  "title": "Corning UV DG 37 Tinted Optical Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=4ebe773165294ded9695e93a6b0da12b",
+  "matwebCode": "CCORN911 / 233322",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : 100 % UV absorbing glass suited for general or special purpose Tinted Glass. Gray blue color with excellent color rendition. Pass all national and international standards for traffic signal recognition.",
+  "density": 2.48,
+  "cte": [
+   {
+    "value": 6.81,
+    "tMinC": null,
+    "tMaxC": null
+   }
+  ],
+  "softeningC": 649,
+  "annealingC": 493,
+  "strainC": 649,
+  "refractiveIndex": [
+   {
+    "value": 1.52068,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52108,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.5232,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52533,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52923,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52974,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 60.7,
+    "type": "ve"
+   },
+   {
+    "value": 61.2,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "At 2.00 mm: luminous 37% (380-780 nm); blue light 43% (380-500 nm); UV transmittance <=0.10% in all listed bands (280-315, 315-350, 380-500 nm)",
+  "color": "Gray-Blue",
+  "anomalies": "Strain Point (649 °C) printed equal to Softening Point and above Annealing Point (493 °C) — physically implausible, likely a data-entry error. UV Transmittance rows labeled 380-500 nm show <=0.10% while visible blue-light transmission in the same band is 43% — UV band labels appear misprinted (garbled 'UV - B t?(max)' comments)."
+ },
+ {
+  "file": "Corning XDF DARK GRAY Tinted Photochromic Glass.pdf",
+  "title": "Corning XDF DARK GRAY Tinted Photochromic Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=5e1c0573955f4ba289093cb3e8c86113",
+  "matwebCode": "CCORN928 / 233339",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Pretinted 45% photochromic glass suited for general or special purpose Tinted Glasses. Neutral gray with excellent color rendition. Pass cited standards for traffic signal recognition at 2 mm thickness. Blanks for corrective lenses available on request.",
+  "density": 2.41,
+  "cte": [
+   {
+    "value": 6.5,
+    "tMinC": 20,
+    "tMaxC": 300
+   }
+  ],
+  "softeningC": 665,
+  "annealingC": 495,
+  "strainC": 665,
+  "refractiveIndex": [
+   {
+    "value": 1.52017,
+    "wavelengthNm": 656.3,
+    "line": "C; Hydrogen"
+   },
+   {
+    "value": 1.52064,
+    "wavelengthNm": 643.8,
+    "line": "C'; Cadmium"
+   },
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   },
+   {
+    "value": 1.52518,
+    "wavelengthNm": 546.1,
+    "line": "e; Mercury"
+   },
+   {
+    "value": 1.52933,
+    "wavelengthNm": 486.1,
+    "line": "F; Hydrogen"
+   },
+   {
+    "value": 1.52992,
+    "wavelengthNm": 480,
+    "line": "F'; Cadmium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 56.6,
+    "type": "ve"
+   },
+   {
+    "value": 57,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "At 2.00 mm: luminous 44% faded / 15.5% darkened (380-780 nm); blue light 45% faded / 16% darkened (380-500 nm); Solar UV-B <=0.10%; Solar UV-A 4.5% faded / 1.5% darkened; t(max) 315-350 nm: 3.0% faded / 1.0% darkened; t(moy) 380-500 nm: 7.0% faded / 2.0% darkened",
+  "color": "Gray",
+  "anomalies": "Strain Point (665 °C) printed equal to Softening Point and above Annealing Point (495 °C) — physically implausible, likely a data-entry error. Some transmission comments use French 't(moy)' (average)."
+ },
+ {
+  "file": "Corning XDF LIGHT GRAY Tinted Photochromic Glass.pdf",
+  "title": "Corning XDF LIGHT GRAY Tinted Photochromic Glass",
+  "matwebUrl": "https://www.matweb.com/search/DataSheet.aspx?MatGUID=5a2bc5dafd62478a95b7dea797d78ae3",
+  "matwebCode": "CCORN929 / 233340",
+  "providedBy": "Information provided by Corning Incorporated.",
+  "materialNotes": "Application : Pretinted 77% photochromic glass suited for general or special purpose Tinted glasses. Neutral gray with excellent color rendition. Pass cited standards for traffic signal recognition at 2 mm thickness. Blanks for corrective lenses available on request.",
+  "density": 2.41,
+  "cte": [
+   {
+    "value": 6.35,
+    "tMinC": 20,
+    "tMaxC": 300
+   }
+  ],
+  "softeningC": 665,
+  "annealingC": 495,
+  "strainC": 665,
+  "refractiveIndex": [
+   {
+    "value": 1.523,
+    "wavelengthNm": 587.6,
+    "line": "d; Helium"
+   }
+  ],
+  "abbe": [
+   {
+    "value": 56.7,
+    "type": "vd"
+   }
+  ],
+  "transmissionSummary": "At 2.00 mm: luminous 77% faded / 25% darkened (380-780 nm); blue light 75% faded / 25% darkened (380-500 nm); Solar UV-B <=0.10%; Solar UV-A 7.0% faded / 2.0% darkened; t(max) 315-350 nm: 5.0% faded / 2.0% darkened; t(moy) 380-500 nm: 10% faded / 3.0% darkened",
+  "color": "Gray",
+  "anomalies": "Strain Point (665 °C) printed equal to Softening Point and above Annealing Point (495 °C) — physically implausible, likely a data-entry error. Some transmission comments use French 't(moy)' (average)."
+ }
+]

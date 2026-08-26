@@ -1,3 +1,6 @@
 node_modules/
 dist/
 public/data/
+
+# Archived MatWeb datasheet PDFs — MatWeb terms prohibit republication; keep local only (repo is public)
+corning_glasses/

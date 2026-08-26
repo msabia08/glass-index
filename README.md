@@ -92,6 +92,16 @@ corning.agf exists in the mirror but is the legacy Corning France optical
 catalog (old glass codes), so it is deliberately not ingested; modern Corning
 products (HPFS, ULE, Pyrex, Gorilla) remain hand-curated per Phase 6.
 
+**Corning MatWeb sheets:** the archived datasheet PDFs in `corning_glasses/`
+are extracted into `data/raw/matweb-corning.json` and ingested by
+`scripts/ingest-matweb.ts` (tier 4, one source citation per document, PDF
+path recorded). Only Corning-credited sheets are ingested; third-party sheets
+in the folder are skipped by name with a report. Known compilation errors are
+rejected mechanically: strain points duplicated onto softening points,
+refractive-index lines that violate normal dispersion, implausible rangeless
+CTEs. CTE values printed without a temperature range are surfaced in the
+description only, never as conditioned measurements (§3.7).
+
 ## Deviations from the spec, and why
 
 1. **No Postgres yet.** The curation store is the typed seed modules in
